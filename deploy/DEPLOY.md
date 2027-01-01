@@ -5,8 +5,7 @@ sur la box : le bundle est construit par la CI, déposé sur S3, puis déplié p
 
 | Élément | Valeur |
 |---|---|
-| Arbre | `/var/www/django_websites/billing_frontend` |
-| Docroot | `dist/billing-frontend/browser` |
+| Docroot | `/srv/billing/www/site` (utilisateur `billing`, pas de clone sur la box) |
 | vhost | `billing.foxugly.com` → `deploy/nginx/billing-frontend.conf` |
 | Config d'exécution | SSM `/billing-frontend/prod` → snippet nginx → `window.__BILLING__` |
 | Unit | `billing-frontend-runtime-fetch` (oneshot root) |
